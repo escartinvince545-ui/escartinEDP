@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest Loading Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loading-overlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <h2>Loading your quest...</h2>
+        </div>
+    </div>
+
+    <!-- Fixed HUD (top-right) -->
+    <div id="hud">
+        <div class="hud-item">
+            <span class="hud-label">Width:</span>
+            <span id="hud-width">0</span>px
+        </div>
+        <div class="hud-item">
+            <span class="hud-label">Height:</span>
+            <span id="hud-height">0</span>px
+        </div>
+        <div class="hud-item">
+            <span class="hud-label">Device:</span>
+            <span id="hud-device">Desktop</span>
+        </div>
+    </div>
+
+    <!-- Progress Bar (top) -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <!-- Boss Approaching Banner -->
+    <div id="boss-banner" class="hidden">
+        ⚠️ Boss Approaching!
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="level locked" data-level="0">
+            <div class="level-content">
+                <h1>⚔️ Start Quest ⚔️</h1>
+                <p>Your adventure begins here. Scroll down to embark on your journey!</p>
+                <div class="scroll-indicator">↓</div>
+            </div>
+        </section>
+
+        <!-- Level 1 -->
+        <section id="level-1" class="level locked" data-level="1">
+            <div class="level-content">
+                <h2>🌲 Level 1: The Forest 🌲</h2>
+                <p>You enter a mysterious forest filled with ancient secrets. The path ahead is dark, but courage guides your way.</p>
+                <div class="level-icon">🌲</div>
+            </div>
+        </section>
+
+        <!-- Level 2 -->
+        <section id="level-2" class="level locked" data-level="2">
+            <div class="level-content">
+                <h2>🏰 Level 2: The Castle 🏰</h2>
+                <p>A grand castle stands before you, its towers reaching toward the heavens. What treasures lie within?</p>
+                <div class="level-icon">🏰</div>
+            </div>
+        </section>
+
+        <!-- Level 3 -->
+        <section id="level-3" class="level locked" data-level="3">
+            <div class="level-content">
+                <h2>🐉 Level 3: Dragon's Lair 🐉</h2>
+                <p>The air grows hot as you approach the dragon's lair. Tremble not, brave hero, for your destiny awaits!</p>
+                <div class="level-icon">🐉</div>
+            </div>
+        </section>
+
+        <!-- Level 4 -->
+        <section id="level-4" class="level locked" data-level="4">
+            <div class="level-content">
+                <h2>💎 Level 4: The Crystal Chamber 💎</h2>
+                <p>Crystals of immense power illuminate the chamber. This is the final test before facing the boss!</p>
+                <div class="level-icon">💎</div>
+            </div>
+        </section>
+
+        <!-- Boss Section -->
+        <section id="boss" class="level locked" data-level="5">
+            <div class="level-content">
+                <h1>👹 Final Boss 👹</h2>
+                <p>The ultimate challenge awaits! Defeat the Dark Lord and claim your glory!</p>
+                <div class="boss-icon">👹</div>
+                <button class="quest-button">Victory!</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
